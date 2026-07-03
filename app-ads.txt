@@ -1,5 +1,1 @@
-# app-ads.txt untuk AirFry Times (WAJIB untuk fill-rate AdMob yang sehat)
-# GANTI pub-XXXXXXXXXXXXXXXX dengan Publisher ID AdMob Anda
-# (AdMob console → Settings → Account information → Publisher ID)
-# lalu HAPUS semua baris komentar (#) ini — file final hanya berisi 1 baris di bawah.
 google.com, pub-6492768292430777, DIRECT, f08c47fec0942fa0
